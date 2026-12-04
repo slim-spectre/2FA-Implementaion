@@ -25,7 +25,7 @@ builder.Services
 
 builder.Services.Configure<DataProtectionTokenProviderOptions>(options =>
 {
-    options.TokenLifespan = TimeSpan.FromSeconds(15);
+    options.TokenLifespan = TimeSpan.FromMinutes(15);
 });
 
 builder.Services.Configure<SecurityStampValidatorOptions>(options =>

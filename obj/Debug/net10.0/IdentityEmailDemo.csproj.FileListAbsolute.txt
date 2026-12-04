@@ -145,3 +145,4 @@ D:\Programming\aspNet-homeworks\2fa\05-identity-email-confirmation\obj\Debug\net
 D:\Programming\aspNet-homeworks\2fa\05-identity-email-confirmation\obj\Debug\net10.0\IdentityEmailDemo.pdb
 D:\Programming\aspNet-homeworks\2fa\05-identity-email-confirmation\obj\Debug\net10.0\IdentityEmailDemo.genruntimeconfig.cache
 D:\Programming\aspNet-homeworks\2fa\05-identity-email-confirmation\obj\Debug\net10.0\ref\IdentityEmailDemo.dll
+D:\Programming\aspNet-homeworks\2fa\05-identity-email-confirmation\obj\Debug\net10.0\IdentityEmailDemo.sourcelink.json

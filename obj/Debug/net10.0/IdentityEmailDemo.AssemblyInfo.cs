@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IdentityEmailDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ae1c09ce8316f041e1fb93ceb12e744eadf700a")]
 [assembly: System.Reflection.AssemblyProductAttribute("IdentityEmailDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IdentityEmailDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
